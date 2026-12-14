@@ -1,6 +1,7 @@
-# Hi, I'm Alexander 👋
-
-**Data Engineer Lead at [Bsale](https://www.bsale.com.pe/)** · Peru 🇵🇪
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Alexander Obispo, Data Engineer Lead at Bsale. A data lineage graph: MariaDB, MongoDB and S3 flow through Airflow into bronze, silver and gold layers, then to Superset and a data catalog.">
+</picture>
 
 I build and run the data platform behind Bsale's analytics: ingestion pipelines from production databases, the data warehouse, orchestration, and the BI and catalog layers on top of it.
 Before data, I worked as a backend developer, which still shapes how I build pipelines: tested, observable, and easy to maintain.
