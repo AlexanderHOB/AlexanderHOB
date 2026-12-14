@@ -4,7 +4,8 @@
 </picture>
 
 I build and run the data platform behind Bsale's analytics: ingestion pipelines from production databases, the data warehouse, orchestration, and the BI and catalog layers on top of it.
-Before data, I worked as a backend developer, which still shapes how I build pipelines: tested, observable, and easy to maintain.
+
+I came to data from software engineering. For years I built full-stack products, from APIs in Laravel, Node and Go to frontends in Vue and React, including sales and management systems for real businesses. That background shapes how I build pipelines: as software, with clean architecture, tests, and code that is easy to maintain.
 
 - 🏗️ Focus: data pipelines, data warehousing, and data quality
 - 🌱 Currently learning: **Databricks** and the lakehouse architecture (Spark, Delta Lake)
@@ -26,6 +27,14 @@ Before data, I worked as a backend developer, which still shapes how I build pip
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
 ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat)
+
+**Software engineering**
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat&logo=react&logoColor=white)
 
 **Platform**
 
