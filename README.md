@@ -46,8 +46,8 @@ I came to data from software engineering. For years I built full-stack products,
 
 | Project | Description |
 | --- | --- |
-| 🚧 **Databricks lakehouse** *(in progress)* | End-to-end pipeline with the medallion architecture (bronze → silver → gold) on Delta Lake. |
-| [PenionSystem](https://github.com/AlexanderHOB/PenionSystem) | Point-of-sale and management system built for a restaurant in production (Vue). |
+| 🚧 **enterprise-lakehouse-platform** *(in progress)* | Enterprise-inspired retail lakehouse with Azure Databricks, Delta Lake, Unity Catalog, Terraform, and automated data pipelines. |
+| [PenionSystem](https://github.com/AlexanderHOB/PenionSystem) | Point-of-sale and management system built for a restaurant (Vue). |
 | [generador-proformas](https://github.com/AlexanderHOB/generador-proformas) | Generates one-page sales documents as PDF in the browser. |
 | [ScrapyIntelligenceAgent](https://github.com/AlexanderHOB/ScrapyIntelligenceAgent) | Web app built on data scraped from the CIA World Factbook. |
 | [bookings](https://github.com/AlexanderHOB/bookings) | Booking web app written in Go. |
