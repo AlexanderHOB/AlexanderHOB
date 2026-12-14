@@ -47,9 +47,10 @@ I came to data from software engineering. For years I built full-stack products,
 | Project | Description |
 | --- | --- |
 | 🚧 **Databricks lakehouse** *(in progress)* | End-to-end pipeline with the medallion architecture (bronze → silver → gold) on Delta Lake. |
+| [PenionSystem](https://github.com/AlexanderHOB/PenionSystem) | Point-of-sale and management system built for a restaurant in production (Vue). |
 | [generador-proformas](https://github.com/AlexanderHOB/generador-proformas) | Generates one-page sales documents as PDF in the browser. |
 | [ScrapyIntelligenceAgent](https://github.com/AlexanderHOB/ScrapyIntelligenceAgent) | Web app built on data scraped from the CIA World Factbook. |
-| [Web-Scrapper-Noticias](https://github.com/AlexanderHOB/Web-Scrapper-Noticias) | News scraper in Python. |
+| [bookings](https://github.com/AlexanderHOB/bookings) | Booking web app written in Go. |
 | [Algoritmo_Backpropagation](https://github.com/AlexanderHOB/Algoritmo_Backpropagation) | Neural network backpropagation implemented from scratch in Java. |
 
 ## Contact
